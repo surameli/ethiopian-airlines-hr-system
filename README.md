@@ -18,3 +18,14 @@ It uses AI to assist HR teams in reviewing applicant information, analyzing qual
 - **HR Dashboard** – Monitor recruitment activities and applicant statistics.
 - **Application Tracking** – Track candidates throughout the recruitment process.
 - **AI Integration** – Use AI capabilities to assist with recruitment-related tasks.
+
+
+## 🛠️ Technologies Used
+
+- **Frontend:** React.js
+- **Styling:** CSS / Tailwind CSS
+- **Backend:** Node.js and Express.js
+- **Database:** [Add your database]
+- **AI Integration:** Groq API
+- **API Communication:** REST API
+- **Version Control:** Git and GitHub
