@@ -32,7 +32,7 @@ It uses AI to assist HR teams in reviewing applicant information, analyzing qual
 
 📂 Project Structure
 
-```
+```text
 
 AI-Recruitment-System/
 │
