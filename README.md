@@ -32,6 +32,8 @@ It uses AI to assist HR teams in reviewing applicant information, analyzing qual
 
 📂 Project Structure
 
+```text
+
 AI-Recruitment-System/
 │
 ├── client/                 # React frontend
@@ -52,3 +54,4 @@ AI-Recruitment-System/
 │   └── package.json
 │
 └── README.md
+```
