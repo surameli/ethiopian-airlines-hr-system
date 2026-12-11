@@ -29,3 +29,26 @@ It uses AI to assist HR teams in reviewing applicant information, analyzing qual
 - **AI Integration:** Groq API
 - **API Communication:** REST API
 - **Version Control:** Git and GitHub
+
+📂 Project Structure
+
+AI-Recruitment-System/
+│
+├── client/                 # React frontend
+│   ├── src/
+│   │   ├── components/
+│   │   ├── pages/
+│   │   ├── services/
+│   │   └── assets/
+│   └── package.json
+│
+├── server/                 # Backend application
+│   ├── src/
+│   │   ├── controllers/
+│   │   ├── routes/
+│   │   ├── models/
+│   │   ├── middleware/
+│   │   └── services/
+│   └── package.json
+│
+└── README.md
